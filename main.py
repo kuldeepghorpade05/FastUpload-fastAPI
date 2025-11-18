@@ -56,3 +56,7 @@ async def create_upload_file(file: UploadFile):
         
     except Exception as e:
         return {"error": str(e)}
+
+
+# curl cmd
+# curl -X POST "http://127.0.0.1:8000/files/"   -H "accept: application/json"   -H "Content-Type: multipart/form-data"   -F "file=@/home/kuldeepghorpade/Downloads/BookMyShow-Clone-master.zip"

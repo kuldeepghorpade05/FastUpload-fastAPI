@@ -9,11 +9,6 @@ __pycache__/
 env/
 venv/
 
-# Distribution / packaging
-*.egg-info/
-dist/
-build/
-
 # Uploads (ignore everything inside, keep folder)
 uploads/*
 !uploads/.gitignore
